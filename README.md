@@ -8,3 +8,4 @@
 
 3. Solution
 "I performed a comprehensive data analysis using SQL Server to uncover actionable business insights. By solving key analytical questions, the store can now optimize inventory, target promotions, and improve overall service quality."
+
